@@ -1,0 +1,55 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: rgb(100, 99, 97);
+}
+
+.calculator_grill{
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    min-height: 100vh;
+    grid-template-columns: repeat(5, 100px);
+    grid-template-rows: minmax(120px, auto) repeat(5, 100px);
+}
+
+.calculator_grill > button {
+    cursor: pointer;
+    font-size: 2rem; 
+    border: 1px solid rgb(175, 171, 171);
+    outline: none;
+    background-color: rgb(199, 193, 193)
+}
+
+button[onclick=borrarUno()] {
+    background-color: blue;
+    color:white;
+}
+
+button[name="full-delete"] {
+    background-color: blue;
+    color:white;
+}
+
+.output {
+    grid-column: 1 / -1;
+    background-color: rgb(49, 47, 47);
+    justify-content: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.output .display {
+    color: black;
+    font-size: 1.85rem;
+    text-align: right;
+    width: 400px;
+    height: 60px;
+}
+
+.calculator_grill > button:hover {
+    background-color: white;
+}
